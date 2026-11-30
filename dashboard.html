@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRĀS ISLAND – Admin Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>ADMIN PANEL</h2>
+
+        <a class="nav-link active" onclick="showPage('dashboard')">Dashboard</a>
+        <a class="nav-link" onclick="showPage('activities')">Activities</a>
+        <a class="nav-link" onclick="showPage('packages')">Packages</a>
+        <a class="nav-link" onclick="showPage('users')">Users</a>
+        <a class="nav-link" onclick="showPage('services')">Services</a>
+    </div>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <div class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+    <a href="./LOGIN.HTML" class="logout-link">Logout</a>
+</div>
+
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page active">
+            <h1 class="header-title">Admin Dashboard</h1>
+
+            <div class="cards">
+                <div class="card" onclick="showPage('activities')">
+                    <h3>Activities</h3><p id="activity-count">0</p>
+                </div>
+
+                <div class="card" onclick="showPage('packages')">
+                    <h3>Packages</h3><p id="package-count">0</p>
+                </div>
+
+                <div class="card" onclick="showPage('users')">
+                    <h3>Users</h3><p id="user-count">0</p>
+                </div>
+
+                <div class="card" onclick="showPage('services')">
+                    <h3>Services</h3><p id="service-count">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITIES TABLE -->
+        <section id="activities" class="page">
+            <h1 class="header-title">Activities</h1>
+            <button class="btn-add" onclick="openAddModal('activities')">+ Add Activity</button>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="activity-table-body"></tbody>
+            </table>
+        </section>
+
+        <!-- PACKAGES TABLE -->
+        <section id="packages" class="page">
+            <h1 class="header-title">Packages</h1>
+            <button class="btn-add" onclick="openAddModal('packages')">+ Add Package</button>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Package Name</th>
+                        <th>Price</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="package-table-body"></tbody>
+            </table>
+        </section>
+
+        <!-- USERS TABLE -->
+        <section id="users" class="page">
+            <h1 class="header-title">Users</h1>
+            <button class="btn-add" onclick="openAddModal('users')">+ Add User</button>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body"></tbody>
+            </table>
+        </section>
+
+        <!-- SERVICES TABLE -->
+        <section id="services" class="page">
+            <h1 class="header-title">Services</h1>
+            <button class="btn-add" onclick="openAddModal('services')">+ Add Service</button>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Service</th>
+                        <th>Description</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="service-table-body"></tbody>
+            </table>
+        </section>
+
+        <!-- UNIVERSAL MODAL (ADD / EDIT) -->
+        <div id="modal" class="modal">
+            <div class="modal-box">
+                <h3 id="modal-title">Add</h3>
+
+                <input id="modal-name" type="text" placeholder="Enter name">
+                <input id="modal-extra" type="text" placeholder="Extra field (optional)">
+                <textarea id="modal-description" placeholder="Enter description"></textarea>
+
+                <button class="submit-btn" onclick="submitModal()">Submit</button>
+                <button class="close-btn" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

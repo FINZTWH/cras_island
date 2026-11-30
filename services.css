@@ -1,0 +1,105 @@
+/* GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f4f4;
+}
+
+/* TOP NAV */
+.top-nav {
+    background: #0d1b2a;
+    color: white;
+    padding: 20px;
+    /* text-align: center; */
+    position: relative;
+}
+
+.top-nav .back-btn {
+    position: absolute;
+    right: 20px;
+    top: 40px;
+    color: #fff;
+    text-decoration: none;
+    background: #1b263b;
+    /* padding: 8px 15px; */
+    border-radius: 5px;
+    font-size: 14px;
+    /* transition: 0.3s; */
+}
+
+.top-nav .back-btn:hover {
+    background: #415a77;
+}
+
+/* GRID LAYOUT */
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+/* CARD */
+.activity-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+/* TITLES */
+.activity-card h3 {
+    margin: 0;
+    font-weight: 600;
+    color: #0d1b2a;
+}
+
+.activity-card p {
+    color: #555;
+    margin: 10px 0 20px;
+}
+
+/* BUTTONS */
+.edit-btn, .save-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.edit-btn {
+    background: #1b263b;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #415a77;
+}
+
+.save-btn {
+    background: #2ecc71;
+    color: white;
+    margin-left: 10px;
+}
+
+.save-btn:hover {
+    background: #27ae60;
+}
+
+/* INPUT FIELDS DURING EDIT */
+.editing {
+    border: 1px solid #415a77;
+    padding: 6px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}

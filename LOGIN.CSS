@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    /* background: linear-gradient(135deg, #001f3f, #0074D9); */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 380px;
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+    animation: fadeIn 0.4s ease;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #001f3f;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #0074D9;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(0,116,217,0.4);
+}
+
+
+
+/* 
+.btn-login{
+    display: inline-block;    
+    text-decoration: none;
+    background: #000;        
+    color: #fff;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-align: center;
+    width: 100%;
+}
+
+.btn-login:hover {
+    background: #444;        
+}  */
+
+
+.btn-login {
+    background: #0d95f6;          /* Deep blue */
+    color: #ffffff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 100%;                  /* Make it full-width if placed inside a form */
+    max-width: 300px;             /* Optional: limit width */
+    display: block;
+    margin: 10px auto;
+}
+
+.btn-login:hover {
+    background: #1965a4;          /* Slightly darker on hover */
+    transform: translateY(-2px);
+}
+
+.btn-login:active {
+    transform: scale(0.97);
+}
+
+
+
+.message {
+    text-align: center;
+    margin-top: 12px;
+    color: red;
+    font-size: 14px;
+    height: 18px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ===================== MEDIA QUERIES ===================== */
+
+/* Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+        height: auto;
+        align-items: flex-start;
+    }
+
+    .login-box {
+        max-width: 90%;
+        padding: 30px 25px;
+    }
+}
+
+/* Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+    .login-box {
+        max-width: 95%;
+        padding: 25px 20px;
+    }
+
+    .login-box h2 {
+        font-size: 20px;
+    }
+
+    input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn-login {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+}
+
+/* Very Small Screens (max-width: 360px) */
+@media (max-width: 360px) {
+    .login-box {
+        padding: 20px 15px;
+    }
+
+    .login-box h2 {
+        font-size: 18px;
+    }
+
+    .btn-login {
+        font-size: 14px;
+    }
+}

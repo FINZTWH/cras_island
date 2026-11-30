@@ -1,0 +1,418 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fdfdfd;
+    color: #2a2a2a;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url('./images/romantic-hero.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero .content {
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero .hero-btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 30px;
+    background: #0151ff;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero .hero-btn:hover {
+    background: #111;
+}
+
+/* PACKAGES */
+.packages {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.package-grid {
+    margin-top: 40px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    margin: 15px 0 10px;
+}
+
+.package-card p {
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.book-btn {
+    text-decoration: none;
+    margin: 15px 0 20px;
+    padding: 10px 25px;
+    background: #0151ff;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* FEATURES */
+.features {
+    padding: 60px 5%;
+    background: grey;
+    text-align: center;
+}
+
+.feature-grid {
+    margin-top: 35px;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* GALLERY */
+.gallery {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.gallery-grid {
+    margin-top: 35px;
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+    background: navy;
+    padding: 70px 5%;
+    text-align: center;
+    color: black;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #0151ff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #111;
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fdfdfd;
+    color: #2a2a2a;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url('./images/romantic-hero.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero .content {
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero .hero-btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 30px;
+    background: #0151ff;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero .hero-btn:hover {
+    background: #111;
+}
+
+/* PACKAGES */
+.packages {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.package-grid {
+    margin-top: 40px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    margin: 15px 0 10px;
+}
+
+.package-card p {
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.book-btn {
+    text-decoration: none;
+    margin: 15px 0 20px;
+    padding: 10px 25px;
+    background: #0151ff;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* FEATURES */
+.features {
+    padding: 60px 5%;
+    background: grey;
+    text-align: center;
+}
+
+.feature-grid {
+    margin-top: 35px;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* GALLERY */
+.gallery {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.gallery-grid {
+    margin-top: 35px;
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+    background: navy;
+    padding: 70px 5%;
+    text-align: center;
+    color: black;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #0151ff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #111;
+}
+
+
+/* ============================
+   MEDIA QUERIES FOR MOBILE
+============================ */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .hero {
+        height: 65vh;
+    }
+
+    .hero .content h1 {
+        font-size: 2rem;
+    }
+
+    .package-card img {
+        height: 160px;
+    }
+
+    .gallery-grid img {
+        height: 150px;
+    }
+}
+
+/* Large Phones & Small Tablets (max-width: 768px) */
+@media (max-width: 768px) {
+    .hero {
+        height: 55vh;
+        padding: 0 20px;
+    }
+
+    .hero .content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero .hero-btn {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+
+    .packages,
+    .features,
+    .gallery,
+    .cta {
+        padding: 40px 5%;
+    }
+
+    .package-card img {
+        height: 150px;
+    }
+
+    .gallery-grid img {
+        height: 140px;
+    }
+}
+
+/* Phones (max-width: 480px) */
+@media (max-width: 480px) {
+    .hero {
+        height: 50vh;
+        background-position: center;
+    }
+
+    .hero .content h1 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+        padding: 0 10px;
+    }
+
+    .hero .hero-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card img {
+        height: 140px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 130px;
+    }
+
+    .cta-btn {
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+}

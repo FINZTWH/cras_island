@@ -1,0 +1,453 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    background: url('IMAGES/family-hero.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #00bcd4;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0097a7;
+}
+
+/* INTRO */
+.intro-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fafafa;
+}
+
+.intro-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* PACKAGES */
+.packages-section {
+    width: 90%;
+    margin: 60px auto;
+}
+
+.packages-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    padding: 15px 0;
+    font-size: 22px;
+}
+
+.package-card p {
+    padding: 0 15px 15px;
+    font-size: 14px;
+}
+
+.book-btn {
+    background: #0151ff;
+    text-decoration: none;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* ACTIVITIES */
+/* Section styling */
+.activities-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.activities-section h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #003049; /* Deep blue for elegance */
+}
+
+/* Grid layout */
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Cards as links */
+.activity-card {
+    display: block;
+    padding: 18px;
+    background: #f0f8ff;
+    border-radius: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #003049;
+    font-weight: 500;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 2px solid #e0f2ff;
+}
+
+/* Hover effect */
+.activity-card:hover {
+    background: #003049;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* .activities-section {
+    background: #fafafa;
+    padding: 60px 20px;
+}
+
+.activities-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.activity-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.activity-card:hover {
+    background: #0151ff;
+    color: #fff;
+} */
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    margin-top: 40px;
+}
+
+.package-card, .activity-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s ease;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HERO */
+.hero-section {
+    position: relative;
+    height: 80vh;
+    background: url('IMAGES/family-hero.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 28px;
+    background: #00bcd4;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0097a7;
+}
+
+/* INTRO */
+.intro-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fafafa;
+}
+
+.intro-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+/* PACKAGES */
+.packages-section {
+    width: 90%;
+    margin: 60px auto;
+}
+
+.packages-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    padding: 15px 0;
+    font-size: 22px;
+}
+
+.package-card p {
+    padding: 0 15px 15px;
+    font-size: 14px;
+}
+
+.book-btn {
+    background: #0151ff;
+    text-decoration: none;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* ACTIVITIES */
+/* Section styling */
+.activities-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.activities-section h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #003049; /* Deep blue for elegance */
+}
+
+/* Grid layout */
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Cards as links */
+.activity-card {
+    display: block;
+    padding: 18px;
+    background: #f0f8ff;
+    border-radius: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #003049;
+    font-weight: 500;
+    text-align: center;
+    transition: 0.3s ease;
+    border: 2px solid #e0f2ff;
+}
+
+/* Hover effect */
+.activity-card:hover {
+    background: #003049;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+    margin-top: 40px;
+}
+
+.package-card, .activity-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s ease;
+}
+
+/* --- MEDIA QUERY for smaller screens (max-width: 768px) --- */
+@media (max-width: 768px) {
+    /* HERO */
+    .hero-section {
+        height: 60vh; /* Make hero section a bit shorter on mobile */
+    }
+
+    .hero-content h1 {
+        font-size: 40px; /* Reduce heading size */
+    }
+
+    .hero-content p {
+        font-size: 16px; /* Reduce paragraph size */
+        padding: 0 15px; /* Add horizontal padding for smaller screens */
+    }
+
+    /* INTRO */
+    .intro-section h2 {
+        font-size: 28px;
+    }
+    
+    /* PACKAGES */
+    .packages-section {
+        width: 95%; /* Use more width on small screens */
+    }
+
+    .packages-section h2 {
+        font-size: 28px;
+    }
+    
+    /* ACTIVITIES */
+    .activities-section h2 {
+        font-size: 28px;
+    }
+    
+    /* The activities-grid and packages-grid already use auto-fit/minmax, 
+       which should make them naturally responsive, but we can ensure a 
+       more single-column look if the minmax is met. */
+    .activities-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+}

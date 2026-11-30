@@ -1,0 +1,454 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* HEADER */
+.lux-header {
+    position: relative;
+    height: 70vh;
+    background: url('IMAGES/luxury-banner.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.lux-header .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.lux-title {
+    position: relative;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.lux-subtitle {
+    position: relative;
+    color: #ddd;
+    margin-top: 10px;
+    font-size: 1.3rem;
+}
+
+/* SECTION */
+.lux-section {
+    width: 90%;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.section-desc {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* LUXURY CARDS */
+.lux-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.lux-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.lux-card:hover {
+    transform: translateY(-10px);
+}
+
+.lux-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.lux-info {
+    padding: 18px;
+    text-align: left;
+}
+
+.lux-info h3 {
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.lux-info p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+/* BUTTON */
+.book-btn {
+    padding: 10px 20px;
+    background: #0151ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* HEADER */
+.lux-header {
+    position: relative;
+    height: 70vh;
+    background: url('IMAGES/luxury-banner.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.lux-header .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.lux-title {
+    position: relative;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.lux-subtitle {
+    position: relative;
+    color: #ddd;
+    margin-top: 10px;
+    font-size: 1.3rem;
+}
+
+/* SECTION */
+.lux-section {
+    width: 90%;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.section-desc {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* LUXURY CARDS */
+.lux-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.lux-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.lux-card:hover {
+    transform: translateY(-10px);
+}
+
+.lux-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.lux-info {
+    padding: 18px;
+    text-align: left;
+}
+
+.lux-info h3 {
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.lux-info p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+/* BUTTON */
+.book-btn {
+    padding: 10px 20px;
+    background: #0151ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* --- MEDIA QUERY FOR SMALLER SCREENS (e.g., max-width: 768px) --- */
+@media (max-width: 768px) {
+    /* HEADER Adjustments */
+    .lux-header {
+        height: 50vh; /* Reduce height for smaller screens */
+    }
+
+    .lux-title {
+        font-size: 2.5rem; /* Smaller title font */
+        padding: 0 10px; /* Add some padding to prevent text from hitting the edges */
+    }
+
+    .lux-subtitle {
+        font-size: 1.1rem; /* Smaller subtitle font */
+        padding: 0 10px;
+    }
+
+    /* SECTION Adjustments */
+    .lux-section {
+        width: 95%; /* Use more of the screen width */
+        margin: 40px auto; /* Adjust top/bottom margin */
+    }
+
+    .section-title {
+        font-size: 1.8rem; /* Smaller section title font */
+    }
+
+    /* LUXURY CARDS Adjustments */
+    .lux-grid {
+        /* The auto-fit/minmax structure already helps, but if you wanted to force a single column
+           on very small screens, you could uncomment the line below. */
+        /* grid-template-columns: 1fr; */
+        gap: 20px;
+    }
+
+    .lux-card:hover {
+        transform: none; /* Disable hover effect on touch devices/small screens for better stability */
+    }
+}
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* HEADER */
+.lux-header {
+    position: relative;
+    height: 70vh;
+    background: url('IMAGES/luxury-banner.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.lux-header .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.lux-title {
+    position: relative;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.lux-subtitle {
+    position: relative;
+    color: #ddd;
+    margin-top: 10px;
+    font-size: 1.3rem;
+}
+
+/* SECTION */
+.lux-section {
+    width: 90%;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.section-desc {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* LUXURY CARDS */
+.lux-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.lux-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.lux-card:hover {
+    transform: translateY(-10px);
+}
+
+.lux-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.lux-info {
+    padding: 18px;
+    text-align: left;
+}
+
+.lux-info h3 {
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.lux-info p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+/* BUTTON */
+.book-btn {
+    padding: 10px 20px;
+    background: #0151ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.book-btn:hover {
+    background: #111;
+}
+
+/* --- MEDIA QUERY FOR LARGE SCREENS (min-width: 1200px) --- */
+@media (min-width: 1200px) {
+    /* HEADER Adjustments */
+    .lux-header {
+        height: 80vh; /* Make the header slightly taller for impact */
+    }
+
+    .lux-title {
+        font-size: 4rem; /* Increase title size for prominence */
+    }
+
+    .lux-subtitle {
+        font-size: 1.6rem; /* Increase subtitle size */
+    }
+
+    /* SECTION Adjustments */
+    .lux-section {
+        width: 80%; /* Widen the main content area */
+        max-width: 1400px; /* Prevent it from getting too wide on ultra-wide monitors */
+    }
+
+    .section-title {
+        font-size: 2.8rem; /* Larger section title font */
+    }
+}
+
+/* --- MEDIA QUERY FOR SMALLER SCREENS (max-width: 768px) --- */
+@media (max-width: 768px) {
+    /* HEADER Adjustments */
+    .lux-header {
+        height: 50vh; /* Reduce height for smaller screens */
+    }
+
+    .lux-title {
+        font-size: 2.5rem; /* Smaller title font */
+        padding: 0 10px; /* Add some padding to prevent text from hitting the edges */
+    }
+
+    .lux-subtitle {
+        font-size: 1.1rem; /* Smaller subtitle font */
+        padding: 0 10px;
+    }
+
+    /* SECTION Adjustments */
+    .lux-section {
+        width: 95%; /* Use more of the screen width */
+        margin: 40px auto; /* Adjust top/bottom margin */
+    }
+
+    .section-title {
+        font-size: 1.8rem; /* Smaller section title font */
+    }
+
+    /* LUXURY CARDS Adjustments */
+    .lux-grid {
+        gap: 20px;
+    }
+
+    .lux-card:hover {
+        transform: none; /* Disable hover effect on touch devices/small screens for better stability */
+    }
+}

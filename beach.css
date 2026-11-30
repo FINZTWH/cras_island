@@ -1,0 +1,177 @@
+/* Basic Reset and Global Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* --- Hero Section (Header) --- */
+.hero {
+    background: url('placeholder_beach_bg.jpg') no-repeat center center/cover; 
+    /* NOTE: Replace 'placeholder_beach_bg.jpg' with a real image URL or save a high-res image in the same folder. */
+    background-color: #007bff; /* Fallback color */
+    height: 80vh; /* 80% of the viewport height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+/* Dark overlay for better text readability */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); 
+}
+
+.hero-content {
+    z-index: 10;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+#cta-button {
+  /* Box Model & Layout */
+  display: inline-block; /* Allows setting padding/width and keeps it block-like */
+  padding: 10px 20px; /* Vertical and horizontal spacing inside the link */
+  border: none; /* Removes any default border */
+  border-radius: 5px; /* Slightly rounded corners */
+
+  /* Colors & Background */
+  background-color: #007bff; /* A standard blue color for the button */
+  color: white; /* White text color */
+
+  /* Text & Typography */
+  text-decoration: none; /* Crucial: Removes the default link underline */
+  font-family: Arial, sans-serif; /* Example font */
+  font-size: 16px; /* Example font size */
+  font-weight: bold; /* Makes the text stand out */
+
+  /* Interaction */
+  cursor: pointer; /* Ensures the cursor shows a pointer hand on hover */
+  text-align: center; /* Centers the text (if the width is set) */
+}
+
+/* Optional: Add a hover effect for a better user experience */
+#cta-button:hover {
+  background-color: #0056b3; /* A darker blue on hover */
+}
+
+/* --- Main Content Layout --- */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+/* --- About Section Cards --- */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex: 1;
+    min-width: 250px; /* Ensures cards stack nicely on smaller screens */
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+/* --- Gallery Section --- */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.img-placeholder {
+    /* This simulates where an actual image would go */
+    background-color: #ccc;
+    height: 200px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-style: italic;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* --- Media Queries for Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRĀS ISLAND – About Us</title>
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="./ACTIVITIES.CSS">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+
+
+    <nav class="navbar">
+        <div class="logo">
+        <img src="./images/Gemini_Generated_Image_n1y4ten1y4ten1y4.png" alt="">
+         <span>CRĀS ISLAND </span>
+         </div>
+<!-- 
+    <nav class="navbar">
+        <div class="logo">CRĀS ISLAND</div> -->
+
+        <ul class="nav-links">
+            <li><a href="./TBAY.HTML">Home</a></li>
+            <li><a class="active" href="./ACTIVITIES.HTML">Activities</a></li>
+            <li><a href="./PACKAGES.HTML">Packages</a></li>
+            <li><a href="./ABOUT.HTML">About</a></li>
+            <li><a href="./GALLERY.HTML">Gallery</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a class="Login-btn" href="./LOGIN.HTML">Login</a>
+            <a class="contact-btn" href="./CONTACT.HTML">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Full-Time Adventures on <span>Crās Island</span></h1>
+        <p>Nonstop activities for every traveler — from relaxing beaches to thrilling adventures.</p>
+    </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+    <div class="intro-container">
+        <h2>Discover Paradise Around the Clock</h2>
+        <p>Crās Island is your ultimate escape. Every hour brings a new adventure — whether it's exploring hidden caves, sailing across sparkling waters, hiking lush trails, or soaking in a breathtaking sunset.</p>
+        <p>Our full-time activities are designed for every type of traveler: thrill-seekers, families, couples, or solo explorers. Dive into the island’s beauty and make unforgettable memories.</p>
+    </div>
+</section>
+
+<!-- ACTIVITIES GRID -->
+<section class="destinations">
+
+    <div class="card">
+        <img src="./images/download (1).png" alt="Crās Crystal Beach">
+        <div class="card-content">
+            <h3>Crās Crystal Beach</h3>
+            <p>Swim, sunbathe, or play beach sports on golden sands and crystal-clear waters.</p>
+            <button onclick="openModal('Crās Crystal Beach', 'Enjoy calm waters, soft sand, beach volleyball, and stunning sunset views. Ideal for families, couples, and adventure lovers.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/ac30ea3573e9eda08e94e424e90de7c9.jpg" alt="Crās Hidden Cave">
+        <div class="card-content">
+            <h3>Crās Hidden Cave</h3>
+            <p>Explore mysterious caves with sparkling stones and fascinating formations.</p>
+            <button onclick="openModal('Crās Hidden Cave', 'Discover ancient carvings, echoing chambers, and glowing minerals inside Crās Hidden Cave. A must-see for adventurers and photographers.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/8e0fcbc8792c4018a72489275f9d487e.jpg" alt="Crās Green Forest">
+        <div class="card-content">
+            <h3>Crās Green Forest</h3>
+            <p>Walk along serene nature trails, spot wildlife, and enjoy hidden waterfalls.</p>
+            <button onclick="openModal('Crās Green Forest', 'Follow lush trails, spot native birds, relax near gentle rivers, and capture the beauty of hidden waterfalls.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/e507bd4266c581640bb6593dae1802a6.jpg" alt="Sunset Bay">
+        <div class="card-content">
+            <h3>Sunset Bay Point</h3>
+            <p>Watch the sky turn gold while the ocean sparkles — a romantic paradise.</p>
+            <button onclick="openModal('Sunset Bay Point', 'Enjoy breathtaking sunsets, perfect for evening dates, proposals, and peaceful relaxation by the shore.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/1513c22e7457c68fd28d4c8f404f6234.jpg" alt="Snorkeling Adventure">
+        <div class="card-content">
+            <h3>Snorkeling & Diving</h3>
+            <p>Explore vibrant coral reefs and colorful marine life beneath the waves.</p>
+            <button onclick="openModal('Snorkeling & Diving', 'Guided snorkeling and diving adventures reveal the wonders of Crās Island’s underwater world safely and vividly.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/092f25cf3b955b53ceec4220cd75f875.jpg" alt="Kayaking">
+        <div class="card-content">
+            <h3>Kayaking & Paddleboarding</h3>
+            <p>Glide across calm waters while enjoying stunning coastal views.</p>
+            <button onclick="openModal('Kayaking & Paddleboarding', 'Rent kayaks or paddleboards to explore the island’s coastline at your own pace. Suitable for all skill levels.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/10c5ac5bf7af5c97f0c557b23da0f78f.jpg" alt="Island Trekking">
+        <div class="card-content">
+            <h3>Island Trekking</h3>
+            <p>Guided hikes through forests, hills, and scenic viewpoints.</p>
+            <button onclick="openModal('Island Trekking', 'Follow scenic trails, enjoy panoramic views, and discover hidden gems across Crās Island’s terrain.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/c160e7789e73cee724d7d2881e9f86cc.jpg" alt="Sunset Cruise">
+        <div class="card-content">
+            <h3>Sunset Cruises</h3>
+            <p>Sail along the coast while enjoying magical sunsets and gentle breezes.</p>
+            <button onclick="openModal('Sunset Cruises', 'Relax on evening cruises with drinks, music, and panoramic sunset views of Crās Island’s coastline.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/98f91bb13f8e7effcfab2a9d96c09f02.jpg" alt="Deep Sea Fishing">
+        <div class="card-content">
+            <h3>Deep-Sea Fishing</h3>
+            <p>Catch exotic fish while enjoying the thrill of the open sea.</p>
+            <button onclick="openModal('Deep-Sea Fishing', 'Join our fishing expeditions and reel in some of the island’s finest catch. Great for adventure seekers and families.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/2e3af1eec0f5c9f47b977d0cc918a41b.jpg" alt="Cultural Tours">
+        <div class="card-content">
+            <h3>Cultural Tours</h3>
+            <p>Experience the local traditions, food, and history of Crās Island.</p>
+            <button onclick="openModal('Cultural Tours', 'Guided tours introduce you to local crafts, history, and culinary delights for an authentic island experience.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./images/dc1a50f6ed3ff2b35e095c09c639c473.jpg" alt="Yoga Retreats">
+        <div class="card-content">
+            <h3>Yoga & Wellness Retreats</h3>
+            <p>Relax your mind and body with guided sessions by the beach or in nature.</p>
+            <button onclick="openModal('Yoga & Wellness Retreats', 'Daily yoga, meditation, and wellness programs to refresh your body, mind, and soul amidst nature’s beauty.')">Read More</button>
+        </div>
+    </div>
+
+    <div class="card">
+    <img src="./images/d8e7b55d26e535ce2fbe8ea1ffac752c.jpg" alt="Beach Horse Riding">
+    <div class="card-content">
+        <h3>Sunset Beach Horse Riding</h3>
+        <p>Experience the thrill of riding along the shoreline as the sun sets.</p>
+        <button onclick="openModal('Sunset Beach Horse Riding', 'A guided horseback riding experience along the scenic coastline, perfect for all skill levels.')">Read More</button>
+    </div>
+</div>
+
+
+</section>
+
+<!-- VIDEO SECTION -->
+
+
+
+<!-- <section class="video-section">
+    <h2>See Crās Island in Motion</h2>
+    <p>Watch the island come alive — from beaches to forests, caves, and crystal waters.</p>
+    <div class="video-container">
+        <video controls>
+            <source src="./video/9fa04efdc93955bb0336c8a7131a6888.0000000.jpg" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section> -->
+
+<!-- EXTRA INFO -->
+<section class="extra-info">
+    <h2>Why Choose Crās Island?</h2>
+    <ul>
+        <li>✔ Safe and family-friendly environment</li>
+        <li>✔ Affordable, customizable travel packages</li>
+        <li>✔ Stunning beaches, caves, forests, and marine life</li>
+        <li>✔ Guided tours by local experts</li>
+        <li>✔ Activities for all ages and interests</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div>
+        <h3>CRĀS ISLAND</h3>
+        <p>Your home of peace, beauty, and unforgettable adventure.</p>
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <ul>
+            <li>Home</li>
+            <li>Destinations</li>
+            <li>Package</li>
+            <li>About</li>
+            <li>Gallery</li>
+            <li>Contact</li>
+            <li>Bookings</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Contact Us</h3>
+        <ul>
+            <li>Email: finidiebiogoh242@gmail.com</li>
+            <li>Phone: +234 811 160 8505</li>
+            <li>Location:  crās Island Resort</li>
+        </ul>
+    </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal">
+    <div id="modal-content">
+        <span id="closeBtn" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+const modal = document.getElementById("modal");
+const modalTitle = document.getElementById("modal-title");
+const modalDesc = document.getElementById("modal-desc");
+
+function openModal(title, description){
+    modal.style.display = "flex";
+    modalTitle.textContent = title;
+    modalDesc.textContent = description;
+}
+
+function closeModal(){
+    modal.style.display = "none";
+}
+
+window.onclick = function(event){
+    if(event.target === modal){
+        closeModal();
+    }
+}
+</script>
+
+</body>
+</html>

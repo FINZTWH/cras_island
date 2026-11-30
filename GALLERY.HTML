@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRĀS ISLAND – Gallery</title>
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="./GALLERY.CSS">
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+
+
+    <nav class="navbar">
+        <div class="logo">
+        <img src="./images/Gemini_Generated_Image_n1y4ten1y4ten1y4.png" alt="">
+         <span>CRĀS ISLAND </span>
+         </div>
+
+
+        <ul class="nav-links">
+            <li><a href="./TBAY.HTML">Home</a></li>
+            <li><a href="./ACTIVITIES.HTML">Activities</a></li>
+            <li><a href="./PACKAGES.HTML">Packages</a></li>
+            <li><a href="./ABOUT.HTML">About</a></li>
+            <li><a href="./GALLERY.HTML" class="active">Gallery</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="./LOGIN.HTML" class="Login-btn">Login</a>
+            <a href="./CONTACT.HTML" class="contact-btn">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1>CRĀS ISLAND GALLERY</h1>
+</section>
+
+<!-- ================= FEATURED SLIDESHOW ================= -->
+<section class="slideshow-section">
+    <h2 class="section-title">Featured Highlights</h2>
+
+    <div class="slideshow-container">
+        <div class="slide fade">
+            <img src="./images/aa3d15fc3b2f9f269c134d0d13c8abda.jpg" alt="Island Landscape">
+        </div>
+
+        <div class="slide fade">
+            <img src="./images/a68dadc96a7a05c082c7ecaa80d07c05.jpg" alt="Island Beach">
+        </div>
+
+        <div class="slide fade">
+            <img src="./images/557886b6f2cd4589342257c7a4b7879f.jpg" alt="Tropical Nature">
+        </div>
+    </div>
+</section>
+
+<!-- ================= FILTER SECTION ================= -->
+<!-- ================= FILTER SECTION ================= -->
+<section class="filter-section">
+    <h2 class="section-title">Browse by Category</h2>
+
+    <div class="filter-buttons">
+        <button class="filter-link active" data-category="all">All</button>
+        <button class="filter-link" data-category="beach">Beach</button>
+        <button class="filter-link" data-category="resort">Resort</button>
+        <button class="filter-link" data-category="adventure">Adventure</button>
+        <button class="filter-link" data-category="nature">Nature</button>
+    </div>
+</section>
+
+<!-- ================= IMAGE GALLERY ================= -->
+<section class="gallery-section">
+    <div class="gallery-grid">
+
+        <img data-category="beach" src="c:\Users\user\Pictures\55a714ac15b267fe98daf9ae66a25602.jpg" alt="Beach View">
+        <img data-category="nature" src="c:\Users\user\Pictures\03e4c852a5de95aba0668785ef57cb7a.jpg" alt="Nature Scene">
+        <img data-category="resort" src="c:\Users\user\Pictures\7fce6fc150a4d13b45996713edbe69fd.jpg" alt="Resort Area">
+        <img data-category="adventure" src="c:\Users\user\Pictures\e4e517c41f606a563e5f1b28215de832.jpg" alt="Adventure Activity">
+        <img data-category="beach" src="c:\Users\user\Pictures\bfe6b78bc016744933647035b4bf864c.jpg" alt="Beautiful Beach">
+        <img data-category="nature" src="c:\Users\user\Pictures\9c2917c84ae857f501bbb2dfcb08dcd3.jpg" alt="Tropical Forest">
+        <img data-category="resort" src="c:\Users\user\Pictures\470d17ee0723a9666e01c91271b23237.jpg" alt="Luxury Resort">
+        <img data-category="adventure" src="c:\Users\user\Pictures\2e3af1eec0f5c9f47b977d0cc918a41b (1).jpg" alt="Adventure Experience">
+
+    </div>
+</section>
+
+<!-- ================= VIDEO GALLERY ================= -->
+<!-- <section class="video-section">
+    <h2 class="section-title">Experience Crās Island in Motion</h2>
+
+    <div class="video-grid">
+        <video controls>
+            <source src="video/1abd3c6a623752ea6e13a3675dd50ddc.0000000.jpg" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="video/74085c08933eee55aa1553c8d63fa311.0000000.jpg" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="video/9fa04efdc93955bb0336c8a7131a6888.0000000.jpg" type="video/mp4">
+        </video>
+    </div>
+</section> -->
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials">
+    <h2 class="section-title">What Visitors Say</h2>
+
+    <div class="testimonial-grid">
+        <div class="testimonial">
+            <p>“Crās Island is a paradise on earth! The beaches are breathtaking.”</p>
+            <h4>— Olivia James</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>“The best vacation of my life. Amazing food, adventure, and peace.”</p>
+            <h4>— Daniel Bright</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>“Every corner of the island feels like a movie scene!”</p>
+            <h4>— Sophia Lee</h4>
+        </div>
+    </div>
+</section>
+
+<!-- ================= DOWNLOAD SECTION ================= -->
+<!-- <section class="download-section">
+    <h2>Download Full Photo Collection</h2>
+    <a href="./CRAS-ISLAND-GALLERY.zip" class="download-btn">Download ZIP File</a>
+</section> -->
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lightbox" id="lightbox">
+    <span class="close-btn" id="closeBtn">&times;</span>
+    <img id="lightbox-img" src="" alt="Expanded Gallery Image">
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div>
+        <h3>CRĀS ISLAND</h3>
+        <p>Your home of peace, beauty, and unforgettable adventure.</p>
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </div>
+
+    <div>
+        <h3>Quick Links</h3>
+        <ul>
+            <li>Home</li>
+            <li>Destinations</li>
+            <li>Package</li>
+            <li>About</li>
+            <li>Gallery</li>
+            <li>Contact</li>
+            <li>Bookings</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Contact Us</h3>
+        <ul>
+            <li>Email: finidiebiogoh242@gmail.com</li>
+            <li>Phone: +234 811 160 8505</li>
+            <li>Location:  crās Island Resort</li>
+        </ul>
+    </div>
+</footer>
+
+<script src="./GALLERY.JS"></script>
+</body>
+</html>
